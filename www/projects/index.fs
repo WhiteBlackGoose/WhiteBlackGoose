@@ -141,6 +141,30 @@ let myProjects = [
 
     { name = "travel-map"; url = "https://travel-map.wbg.gg";
     langs = [ ]; value = Medium; contrib = Created }
+
+    { name = "Neobrush"; url = "https://neobrush.wbg.gg";
+    langs = [ Rust ]; value = Medium; contrib = Created }
+
+    { name = "Thundergoose"; url = "https://github.com/WhiteBlackGoose/Thundergoose";
+    langs = [ Rust ]; value = Medium; contrib = Created }
+
+    { name = "Lumenrift"; url = "https://lumenrift.wbg.gg";
+    langs = [ ]; value = Medium; contrib = Created }
+
+    { name = "Afterlight"; url = "https://million-light-years.wbg.gg";
+    langs = [ ]; value = Medium; contrib = Created }
+
+    { name = "Fahrpraxis"; url = "https://fahrpraxis.wbg.gg";
+    langs = [ ]; value = Medium; contrib = Created }
+
+    { name = "Würzburg flyover"; url = "https://wuerzburg.wbg.gg";
+    langs = [ ]; value = Medium; contrib = Created }
+
+    { name = "Hamsti"; url = "https://github.com/WhiteBlackGoose/hamsti";
+    langs = [ ]; value = Low; contrib = Created }
+
+    { name = "elliptic-curves"; url = "https://github.com/WhiteBlackGoose/elliptic-curves";
+    langs = [ Rust ]; value = Low; contrib = Created }
 ]
 
 let lang2icon = function

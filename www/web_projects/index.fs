@@ -21,6 +21,9 @@ let tools = [
 
     { name = "LambdaCalculusWeb"; domain = "lambda.wbg.gg"; url = "https://lambda.wbg.gg";
       description = "An interactive lambda calculus evaluator, made purely in F#." }
+
+    { name = "Neobrush"; domain = "neobrush.wbg.gg"; url = "https://neobrush.wbg.gg";
+      description = "A fast raster graphics editor in the spirit of Paint.NET, right in your browser. Also available as a native app." }
 ]
 
 let games = [
@@ -29,6 +32,15 @@ let games = [
 
     { name = "Lumenrift"; domain = "lumenrift.wbg.gg"; url = "https://lumenrift.wbg.gg";
       description = "A tower defense game. Keep the Beacon alight through thirty nights of shadow." }
+
+    { name = "Afterlight"; domain = "million-light-years.wbg.gg"; url = "https://million-light-years.wbg.gg";
+      description = "Fly through a 3D universe at true scale, with real special relativity." }
+
+    { name = "Fahrpraxis"; domain = "fahrpraxis.wbg.gg"; url = "https://fahrpraxis.wbg.gg";
+      description = "A driving simulator for practising German traffic rules. In German." }
+
+    { name = "Würzburg flyover"; domain = "wuerzburg.wbg.gg"; url = "https://wuerzburg.wbg.gg";
+      description = "Fly, walk, drive or paraglide through the real Würzburg." }
 ]
 
 let private grid (projects : WebProject list) =
