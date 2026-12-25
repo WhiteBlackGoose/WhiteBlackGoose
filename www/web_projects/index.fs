@@ -36,6 +36,9 @@ let games = [
     { name = "Afterlight"; domain = "million-light-years.wbg.gg"; url = "https://million-light-years.wbg.gg";
       description = "Fly through a 3D universe at true scale, with real special relativity." }
 
+    { name = "Skysong"; domain = "sounds.wbg.gg"; url = "https://sounds.wbg.gg";
+      description = "A rhythm game where every right tap plays a note, and a good run plays the whole melody. Works offline." }
+
     { name = "Fahrpraxis"; domain = "fahrpraxis.wbg.gg"; url = "https://fahrpraxis.wbg.gg";
       description = "A driving simulator for practising German traffic rules. In German." }
 
@@ -47,7 +50,12 @@ let private grid (projects : WebProject list) =
     div [_class "tool-grid"] [
         for project in projects do
             a [_href project.url; _class "tool-card"] [
-                span [_class "tool-name"] [ Text project.name ]
+                span [_class "tool-name"] [
+                    match www.``static``.media.icons.projectIcon project.url with
+                    | Some icon -> icon "24"
+                    | None -> ()
+                    Text project.name
+                ]
                 span [_class "tool-domain"] [ Text project.domain ]
                 span [_class "tool-desc"] [ Text project.description ]
             ]

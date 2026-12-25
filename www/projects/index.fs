@@ -154,6 +154,9 @@ let myProjects = [
     { name = "Afterlight"; url = "https://million-light-years.wbg.gg";
     langs = [ ]; value = Medium; contrib = Created }
 
+    { name = "Skysong"; url = "https://sounds.wbg.gg";
+    langs = [ ]; value = Medium; contrib = Created }
+
     { name = "Fahrpraxis"; url = "https://fahrpraxis.wbg.gg";
     langs = [ ]; value = Medium; contrib = Created }
 
@@ -183,8 +186,9 @@ let lang2icon = function
 let projectsListHtml prjList = [
     ul [_style "column-count: 3; list-style-type: none"] [
     for prj in (prjList |> List.sortBy (fun p -> p.name.ToLower())) do
-        li [] [ 
-            let ics = List.map lang2icon prj.langs |> List.map (fun f -> f "15")
+        li [_style "break-inside: avoid"] [
+            let ownIcon = www.``static``.media.icons.projectIcon prj.url |> Option.toList
+            let ics = ownIcon @ List.map lang2icon prj.langs |> List.map (fun f -> f "15")
             let l = a [_href prj.url; _style "margin-left: 5px"] [ Text prj.name ] 
             match prj.contrib, prj.value with
             | Created, High | Major, High ->
