@@ -160,6 +160,9 @@ let myProjects = [
     { name = "Fahrpraxis"; url = "https://fahrpraxis.wbg.gg";
     langs = [ ]; value = Medium; contrib = Created }
 
+    { name = "Gleitschirm-Simulator"; url = "https://parasim.wbg.gg";
+    langs = [ ]; value = Medium; contrib = Created }
+
     { name = "Würzburg flyover"; url = "https://wuerzburg.wbg.gg";
     langs = [ ]; value = Medium; contrib = Created }
 

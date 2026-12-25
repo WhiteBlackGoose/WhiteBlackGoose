@@ -42,6 +42,9 @@ let games = [
     { name = "Fahrpraxis"; domain = "fahrpraxis.wbg.gg"; url = "https://fahrpraxis.wbg.gg";
       description = "A driving simulator for practising German traffic rules. In German." }
 
+    { name = "Gleitschirm-Simulator"; domain = "parasim.wbg.gg"; url = "https://parasim.wbg.gg";
+      description = "A 3D paragliding simulator with thermals, ridge lift and spot landing practice. Works offline. In German." }
+
     { name = "Würzburg flyover"; domain = "wuerzburg.wbg.gg"; url = "https://wuerzburg.wbg.gg";
       description = "Fly, walk, drive or paraglide through the real Würzburg." }
 ]
