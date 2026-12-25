@@ -134,6 +134,10 @@ let css : XmlNode list = [
    "font-weight", "bold"
    "font-size", "1.1em"
   ]
+  cssClass "tool-card .tool-name img" [
+   "vertical-align", "middle"
+   "margin-right", "8px"
+  ]
   cssClass "tool-card .tool-domain" [
    "display", "block"
    "font-family", "mono"

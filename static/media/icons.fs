@@ -48,3 +48,18 @@ let iOS = mkImg         "iOS logo"         "https://upload.wikimedia.org/wikiped
 let Android = mkImg     "Android logo"     "https://upload.wikimedia.org/wikipedia/commons/d/d7/Android_robot.svg"
 
 let noFacebook = img [_src "https://stallman.org/no-facebook.svg"; _width "200"; _style "float: right;"; _alt "No Facebook"]
+
+// Own icons of my projects (static/media/projects), by project URL
+let projectIcon url : (string -> XmlNode) option =
+    match url with
+    | "https://disc.wbg.gg"                -> Some "libre-disc.svg"
+    | "https://travel-map.wbg.gg"          -> Some "travel-map.svg"
+    | "https://lambda.wbg.gg"              -> Some "lambda.png"
+    | "https://neobrush.wbg.gg"            -> Some "neobrush.svg"
+    | "https://lumenrift.wbg.gg"           -> Some "lumenrift.png"
+    | "https://million-light-years.wbg.gg" -> Some "afterlight.svg"
+    | "https://fahrpraxis.wbg.gg"          -> Some "fahrpraxis.svg"
+    | "https://sounds.wbg.gg"              -> Some "skysong.png"
+    | "https://github.com/WhiteBlackGoose/Thundergoose" -> Some "thundergoose.svg"
+    | _ -> None
+    |> Option.map (fun file -> mkImg "" (Utils.locAwarePath ("static/media/projects/" + file)))
