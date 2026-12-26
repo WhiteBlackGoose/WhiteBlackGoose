@@ -45,6 +45,9 @@ let games = [
     { name = "Gleitschirm-Simulator"; domain = "parasim.wbg.gg"; url = "https://parasim.wbg.gg";
       description = "A 3D paragliding simulator with thermals, ridge lift and spot landing practice. Works offline. In German." }
 
+    { name = "Hamsti"; domain = "hamsti.wbg.gg"; url = "https://hamsti.wbg.gg";
+      description = "Explore a cozy 3D habitat as a dwarf hamster, alone or with friends." }
+
     { name = "Würzburg flyover"; domain = "wuerzburg.wbg.gg"; url = "https://wuerzburg.wbg.gg";
       description = "Fly, walk, drive or paraglide through the real Würzburg." }
 ]

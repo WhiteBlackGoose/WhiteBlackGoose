@@ -61,6 +61,7 @@ let projectIcon url : (string -> XmlNode) option =
     | "https://fahrpraxis.wbg.gg"          -> Some "fahrpraxis.svg"
     | "https://sounds.wbg.gg"              -> Some "skysong.png"
     | "https://parasim.wbg.gg"             -> Some "gleitschirm-simulator.svg"
+    | "https://hamsti.wbg.gg"              -> Some "hamsti.webp"
     | "https://github.com/WhiteBlackGoose/Thundergoose" -> Some "thundergoose.svg"
     | _ -> None
     |> Option.map (fun file -> mkImg "" (Utils.locAwarePath ("static/media/projects/" + file)))

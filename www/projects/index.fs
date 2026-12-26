@@ -166,7 +166,7 @@ let myProjects = [
     { name = "Würzburg flyover"; url = "https://wuerzburg.wbg.gg";
     langs = [ ]; value = Medium; contrib = Created }
 
-    { name = "Hamsti"; url = "https://github.com/WhiteBlackGoose/hamsti";
+    { name = "Hamsti"; url = "https://hamsti.wbg.gg";
     langs = [ ]; value = Low; contrib = Created }
 
     { name = "elliptic-curves"; url = "https://github.com/WhiteBlackGoose/elliptic-curves";
